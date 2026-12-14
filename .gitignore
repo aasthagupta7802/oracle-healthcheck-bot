@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# reports output
+reports/
+
+# IDE
+.vscode/
+.idea/

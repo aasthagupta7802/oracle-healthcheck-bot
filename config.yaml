@@ -1,0 +1,25 @@
+# Oracle Health-Check Bot configuration
+# Adjust thresholds and enable/disable individual checks
+
+checks:
+  tablespace_usage:
+    enabled: true
+    warn_pct: 80
+    crit_pct: 90
+
+  long_sessions:
+    enabled: true
+    threshold_minutes: 60
+
+  invalid_objects:
+    enabled: true
+
+  backup_status:
+    enabled: true
+    max_hours_since_backup: 25
+
+  uptime:
+    enabled: true
+
+  blocking_locks:
+    enabled: true
