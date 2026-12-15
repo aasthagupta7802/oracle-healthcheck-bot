@@ -1,4 +1,11 @@
 # Oracle Health-Check Bot
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-26ai_Free-red?logo=oracle&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+## Sample Report
+
+![Health Check Report](assets/demo_report.png)
 
 A Python-based automated health monitoring tool for Oracle databases. It runs six critical health checks, generates a styled HTML report with pass/warning/critical badges, and returns meaningful exit codes for integration with cron jobs or CI/CD pipelines.
 
